@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,country,timezone,max_capacity_units
+WH-01,Dallas Hub,Dallas,US,America/Chicago,50000
+WH-02,Newark Hub,Newark,US,America/New_York,45000
+WH-03,Rotterdam Hub,Rotterdam,NL,Europe/Amsterdam,60000
+WH-04,Hamburg Hub,Hamburg,DE,Europe/Berlin,40000
+WH-05,Singapore Hub,Singapore,SG,Asia/Singapore,65000
+WH-06,Tokyo Hub,Tokyo,JP,Asia/Tokyo,38000
+WH-07,Los Angeles Hub,Los Angeles,US,America/Los_Angeles,55000
+WH-08,Chennai Hub,Chennai,IN,Asia/Kolkata,42000

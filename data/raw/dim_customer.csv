@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,city,region
+C001,Aarav Sharma,Consumer,Mumbai,West
+C002,Priya Nair,Corporate,Bengaluru,South
+C003,Rohan Verma,Home Office,Delhi,North
+C004,Ananya Reddy,Consumer,Hyderabad,South
+C005,Vikram Singh,Corporate,Pune,West
+C006,Meera Iyer,Consumer,Chennai,South
+C007,Kabir Malhotra,Small Business,Kolkata,East
+C008,Sneha Joshi,Home Office,Ahmedabad,West
+C009,Siddharth Rao,Corporate,Hyderabad,South
+C010,Neha Kulkarni,Small Business,Pune,West

@@ -1,0 +1,24 @@
+name: "supply_chain_risk"
+version: "1.0.0"
+config-version: 2
+
+profile: "supply_chain_duckdb"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+analysis-paths: ["analyses"]
+seed-paths: ["seeds"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  supply_chain_risk:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts

@@ -1,0 +1,41 @@
+supplier_id,supplier_name,region,tier,sla_tier,contracted_lead_days,on_time_target_pct,active_flag
+SUP-0001,Supplier 01 Logistics,APAC,TIER_1,SLA_TIER1,13,93.9,True
+SUP-0002,Supplier 02 Logistics,NA,TIER_2,SLA_TIER2,24,95.4,True
+SUP-0003,Supplier 03 Logistics,NA,TIER_2,SLA_TIER2,7,92.9,True
+SUP-0004,Supplier 04 Logistics,APAC,TIER_1,SLA_TIER1,26,,True
+SUP-0005,Supplier 05 Logistics,eu,TIER_1,sla_tier1,24,92.7,True
+SUP-0006,Supplier 06 Logistics,APAC,TIER_1,SLA_TIER1,23,98.5,True
+SUP-0007,  Supplier 07 Logistics  ,APAC,TIER_2,SLA_TIER1,12,82.7,True
+SUP-0008,Supplier 08 Logistics,NA,TIER_2,SLA_TIER2,14,98.4,True
+SUP-0009,Supplier 09 Logistics,NA,TIER_1,SLA_TIER1,4,85.2,True
+SUP-0010,Supplier 10 Logistics,na,TIER_2,sla_tier2,14,93.4,True
+SUP-0011,Supplier 11 Logistics,EU,TIER_2,SLA_TIER2,5,96.1,True
+SUP-0012,Supplier 12 Logistics,APAC,TIER_1,SLA_TIER1,10,86.9,True
+SUP-0013,Supplier 13 Logistics,EU,TIER_1,SLA_TIER1,23,82.1,False
+SUP-0014,  Supplier 14 Logistics  ,APAC,TIER_2,SLA_TIER2,7,95.3,True
+SUP-0015,Supplier 15 Logistics,eu,TIER_2,sla_tier1,9,93.4,True
+SUP-0016,Supplier 16 Logistics,EU,TIER_2,SLA_TIER2,5,92.8,True
+SUP-0017,Supplier 17 Logistics,EU,TIER_2,SLA_TIER2,18,89.4,True
+SUP-0018,Supplier 18 Logistics,NA,TIER_1,SLA_TIER1,3,96.5,True
+SUP-0019,Supplier 19 Logistics,NA,TIER_1,SLA_TIER1,24,,True
+SUP-0020,Supplier 20 Logistics,eu,TIER_2,sla_tier2,10,93.3,True
+SUP-0021,  Supplier 21 Logistics  ,EU,TIER_2,SLA_TIER1,11,83.5,True
+SUP-0022,Supplier 22 Logistics,APAC,TIER_2,SLA_TIER1,3,90.5,True
+SUP-0023,Supplier 23 Logistics,NA,TIER_2,SLA_TIER2,7,87.1,True
+SUP-0024,Supplier 24 Logistics,EU,TIER_1,SLA_TIER1,12,83.5,True
+SUP-0025,Supplier 25 Logistics,na,TIER_2,sla_tier2,15,86.5,True
+SUP-0026,Supplier 26 Logistics,APAC,TIER_2,SLA_TIER2,20,89.6,False
+SUP-0027,Supplier 27 Logistics,NA,TIER_1,SLA_TIER1,14,89.7,True
+SUP-0028,  Supplier 28 Logistics  ,NA,TIER_1,SLA_TIER1,25,91.8,True
+SUP-0029,Supplier 29 Logistics,NA,TIER_2,SLA_TIER2,15,89.3,True
+SUP-0030,Supplier 30 Logistics,eu,TIER_2,sla_tier2,20,83.4,True
+SUP-0031,Supplier 31 Logistics,EU,TIER_1,SLA_TIER1,7,87.6,True
+SUP-0032,Supplier 32 Logistics,NA,TIER_1,SLA_TIER1,15,92.0,True
+SUP-0033,Supplier 33 Logistics,NA,TIER_2,SLA_TIER2,14,,True
+SUP-0034,Supplier 34 Logistics,NA,TIER_2,SLA_TIER2,11,95.3,True
+SUP-0035,  Supplier 35 Logistics  ,na,TIER_2,sla_tier2,14,91.7,True
+SUP-0036,Supplier 36 Logistics,EU,TIER_1,SLA_TIER1,26,87.6,True
+SUP-0037,Supplier 37 Logistics,EU,TIER_1,SLA_TIER1,10,96.0,True
+SUP-0038,Supplier 38 Logistics,APAC,TIER_1,SLA_TIER1,3,91.4,True
+SUP-0039,Supplier 39 Logistics,NA,TIER_2,SLA_TIER2,9,94.4,False
+SUP-0040,Supplier 40 Logistics,apac,TIER_1,sla_tier1,19,97.6,True

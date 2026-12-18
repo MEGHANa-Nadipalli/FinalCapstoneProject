@@ -1,0 +1,11 @@
+.venv/
+.git/
+.pytest_cache/
+.ruff_cache/
+.env
+data/raw/
+data/interim/
+dbt_supply_chain/target/
+dbt_supply_chain/logs/
+__pycache__/
+*.pyc

@@ -1,0 +1,46 @@
+[project]
+name = "supply-chain-risk-intelligence"
+version = "0.1.0"
+description = "Supply Chain Delay & Supplier Risk Intelligence Platform"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "pandera>=0.20.0",
+    "pyarrow>=15.0.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "duckdb>=1.4.0",
+    "dbt-duckdb>=1.10.0",
+    "streamlit>=1.40.0",
+    "scikit-learn>=1.9.1",
+    "google-genai>=3.11.1",
+    "chromadb>=1.5.9",
+    "rank-bm25>=0.2.2",
+    "mcp>=2.3.0",
+    "fastapi>=0.168.1",
+    "uvicorn>=0.58.0",
+    "langfuse>=5.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2.0",
+    "ruff>=0.6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src", "config"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

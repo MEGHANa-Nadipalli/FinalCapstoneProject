@@ -1,0 +1,13 @@
+order_id,customer_id,order_date,product_category,quantity,unit_price,status
+ORD-1001,CUST-01,2026-11-01,Electronics,2,499.50,completed
+ORD-1002,CUST-02,2026-11-01,  home & kitchen ,1,89.99,COMPLETED
+ORD-1003,,2026-11-02,Electronics,3,150.00,Pending
+,CUST-03,2026-11-02,Books,5,19.95,completed
+ORD-1004,CUST-04,2026-11-03,Clothing,2,45.00, cancelled 
+ORD-1005,CUST-02,2026-11-03,Electronics,,299.00,Completed
+ORD-1006,CUST-05,2026-11-04,  Books ,4,24.50,PENDING
+ORD-1007,CUST-06,2026-11-04,Home & Kitchen,1,120.00,completed
+ORD-1008,CUST-01,2026-11-05,Clothing,3,,Completed
+ORD-1009,CUST-07,2026-11-05,Electronics,1,850.00,COMPLETED
+ORD-1010,,2026-11-06,Books,2,15.00,completed
+ORD-1011,CUST-08,2026-11-06,  Electronics ,2,320.75, shipped

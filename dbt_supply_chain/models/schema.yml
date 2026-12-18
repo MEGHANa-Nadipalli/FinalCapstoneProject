@@ -1,0 +1,111 @@
+version: 2
+
+models:
+  - name: dim_supplier
+    columns:
+      - name: supplier_key
+        tests: [not_null, unique]
+      - name: tier
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["TIER_1", "TIER_2"]
+
+  - name: dim_product
+    columns:
+      - name: product_key
+        tests: [not_null, unique]
+      - name: criticality
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["LOW", "MEDIUM", "HIGH", "CRITICAL"]
+
+  - name: dim_warehouse
+    columns:
+      - name: warehouse_key
+        tests: [not_null, unique]
+
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [not_null, unique]
+
+  - name: fact_purchase_orders
+    columns:
+      - name: po_id
+        tests: [not_null, unique]
+      - name: supplier_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_supplier')
+                field: supplier_key
+      - name: product_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_key
+      - name: warehouse_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_warehouse')
+                field: warehouse_key
+
+  - name: fact_shipments
+    columns:
+      - name: shipment_id
+        tests: [not_null, unique]
+      - name: po_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fact_purchase_orders')
+                field: po_id
+      - name: supplier_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_supplier')
+                field: supplier_key
+      - name: warehouse_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_warehouse')
+                field: warehouse_key
+      - name: transport_mode
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["AIR", "SEA", "ROAD", "RAIL"]
+
+  - name: fact_inventory
+    columns:
+      - name: movement_id
+        tests: [not_null, unique]
+      - name: warehouse_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_warehouse')
+                field: warehouse_key
+      - name: product_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_key

@@ -1,0 +1,10 @@
+supply_chain_duckdb:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "data/processed/supply_chain.duckdb"
+      threads: 4
+      schema: main
+      extensions:
+        - parquet

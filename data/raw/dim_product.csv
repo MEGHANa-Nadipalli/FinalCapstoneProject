@@ -1,0 +1,11 @@
+product_id,product_name,category,sub_category,unit_price
+P101,UltraBook Pro 14,Technology,Laptops,1150.0
+P102,ErgoMesh Office Chair,Furniture,Chairs,280.0
+P103,Wireless Noise-Canceling Headphones,Technology,Audio,190.0
+P104,Standing Desk Converter,Furniture,Tables,340.0
+P105,LaserJet All-in-One Printer,Technology,Printers,220.0
+P106,Executive Leather Notebook Set,Office Supplies,Paper,35.0
+P107,4K IPS Monitor 27-inch,Technology,Monitors,410.0
+P108,Heavy-Duty Paper Shredder,Office Supplies,Appliances,145.0
+P109,Mechanical Wireless Keyboard,Technology,Accessories,125.0
+P110,Modular Storage Cabinet,Furniture,Storage,460.0
